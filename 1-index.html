@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light" data-digits="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F4C97">
+<title>لوحة تحكم الخطوة أكاديمي</title>
+<meta name="description" content="لوحة تحكم أكاديمية الخطوة المصرية — الطلاب، الكورسات، الحصص، المبيعات والتواصل في مكان واحد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F4C97'/%3E%3Ctext x='32' y='46' font-family='Tahoma,sans-serif' font-size='38' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D8%B7%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="لوحة تحكم الخطوة أكاديمي">
+<meta property="og:description" content="الطلاب، الكورسات، الحصص، المبيعات والتواصل — تصميم جديد للوحة التحكم.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <aside class="side" id="side" aria-label="التنقل الرئيسي">
+    <div class="side-top">
+      <a class="brand" href="#/home">
+        <span class="brand-mark" aria-hidden="true">ط</span>
+        <span class="brand-txt">
+          <span class="brand-name">الخطوة أكاديمي</span>
+          <span class="brand-sub">لوحة التحكم</span>
+        </span>
+      </a>
+      <button class="icon-btn rail-btn" id="railBtn" type="button" aria-label="تصغير القائمة">
+        <svg class="i"><use href="#i-panel"/></svg>
+      </button>
+    </div>
+
+    <nav class="nav" id="nav">
+      <p class="nav-label">نظرة عامة</p>
+      <a class="nav-item" href="#/home" data-route="home"><svg class="i"><use href="#i-home"/></svg><span>الرئيسية</span></a>
+      <a class="nav-item" href="#/students" data-route="students"><svg class="i"><use href="#i-users"/></svg><span>الطلاب</span><b class="nav-badge" data-count="students">١٢٨٤</b></a>
+      <a class="nav-item" href="#/content" data-route="content"><svg class="i"><use href="#i-book"/></svg><span>الكورسات</span></a>
+      <a class="nav-item" href="#/teaching" data-route="teaching"><svg class="i"><use href="#i-cap"/></svg><span>المدرسون والحصص</span></a>
+
+      <p class="nav-label">التشغيل</p>
+      <a class="nav-item" href="#/sales" data-route="sales"><svg class="i"><use href="#i-wallet"/></svg><span>المبيعات</span><b class="nav-dot" aria-label="٦ عناصر تحتاج مراجعة"></b></a>
+      <a class="nav-item" href="#/comms" data-route="comms"><svg class="i"><use href="#i-chat"/></svg><span>التواصل</span><b class="nav-badge" data-count="support">١٢</b></a>
+
+      <p class="nav-label">الإدارة</p>
+      <a class="nav-item" href="#/settings" data-route="settings"><svg class="i"><use href="#i-sliders"/></svg><span>الإعدادات</span></a>
+    </nav>
+
+    <div class="side-foot">
+      <div class="quota">
+        <div class="quota-row"><span>باقة المنصة</span><span class="quota-num">٩٤ يوم</span></div>
+        <div class="quota-bar"><i style="width:74%"></i></div>
+        <p class="quota-note">تجديد سنوي · ٤ مارس ٢٠٢٧</p>
+      </div>
+      <a class="help-row" href="#/comms">
+        <svg class="i"><use href="#i-chat"/></svg>
+        <span>الدعم الفني</span>
+        <span class="help-time">٢ د</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="القائمة">
+        <svg class="i"><use href="#i-menu"/></svg>
+      </button>
+
+      <button class="search" id="searchBtn" type="button">
+        <svg class="i"><use href="#i-search"/></svg>
+        <span>ابحث عن طالب، كورس، فاتورة…</span>
+        <kbd>⌘K</kbd>
+      </button>
+
+      <div class="top-gap"></div>
+
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+        <svg class="i only-light"><use href="#i-moon"/></svg>
+        <svg class="i only-dark"><use href="#i-sun"/></svg>
+      </button>
+
+      <button class="icon-btn bell" type="button" aria-label="الإشعارات" data-toast="لا توجد إشعارات جديدة">
+        <svg class="i"><use href="#i-bell"/></svg>
+        <i class="bell-dot"></i>
+      </button>
+
+      <div class="user">
+        <span class="avatar">زش</span>
+        <span class="user-txt">
+          <span class="user-name">زياد الشيخ</span>
+          <span class="user-role">مدير الأكاديمية</span>
+        </span>
+      </div>
+    </header>
+
+    <main class="view" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div class="palette" id="palette" hidden>
+  <div class="palette-scrim" data-close-palette></div>
+  <div class="palette-box" role="dialog" aria-label="بحث سريع">
+    <div class="palette-head">
+      <svg class="i"><use href="#i-search"/></svg>
+      <input id="paletteInput" type="text" placeholder="اكتب اسم طالب أو كورس أو رقم فاتورة" autocomplete="off">
+      <kbd>Esc</kbd>
+    </div>
+    <div class="palette-body" id="paletteBody"></div>
+    <div class="palette-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> تنقل</span>
+      <span><kbd>↵</kbd> فتح</span>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts"></div>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6V20a1 1 0 0 1-1 1h-4.6v-6.2H9.6V21H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.4 20c0-3.1 2.5-5.4 5.6-5.4s5.6 2.3 5.6 5.4"/><path d="M16 5.4a3 3 0 0 1 0 5.6M17.4 14.9c2 .6 3.4 2.4 3.4 4.6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.2A2.2 2.2 0 0 1 6.2 3H20v15.4H6.2A2.2 2.2 0 0 0 4 20.6z"/><path d="M4 20.6A2.2 2.2 0 0 1 6.2 18.4H20"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.4 8.6 12 4 2.6 8.6 12 13.2z"/><path d="M6 10.7v4.6c0 1.6 2.7 2.9 6 2.9s6-1.3 6-2.9v-4.6"/><path d="M21.4 8.6v5.6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v3.4M16 3v3.4"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18"/><circle cx="16.6" cy="14.8" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.2 8.2 0 0 1-11.9 7.3L4 20.5l1.7-4.4A8.2 8.2 0 1 1 20.5 11.6z"/><path d="M8.6 11.6h6.8M8.6 14.8h4.2"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h9M17 17h3"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.2 4.2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8.6a6 6 0 1 0-12 0c0 6.4-2.4 8.1-2.4 8.1h16.8S18 15 18 8.6z"/><path d="M13.7 20.4a2 2 0 0 1-3.4 0"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.6 4.4 4.4L19 7.4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.8 21 19.6H3z"/><path d="M12 9.4v4.4M12 17.1v.1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.6 5.4 19 12 8.6 18.6z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3.6 6h16.8M6.6 12h10.8M10 18h4"/></symbol>
+  <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.6 4.5v15"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3.5h7.4L19 9v11.5H6z"/><path d="M13.4 3.5V9H19"/></symbol>
+  <symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M7.4 7.4a6.5 6.5 0 0 0 0 9.2M16.6 16.6a6.5 6.5 0 0 0 0-9.2"/><path d="M4.6 4.6a10.4 10.4 0 0 0 0 14.8M19.4 19.4a10.4 10.4 0 0 0 0-14.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.4-5.6 6.4-10.4A6.4 6.4 0 0 0 5.6 10.6C5.6 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 5.5H6a1.5 1.5 0 0 0-1.5 1.5v9.5"/></symbol>
+</svg>
+
+<script src="app.js"></script>
+</body>
+</html>
